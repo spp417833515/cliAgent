@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>样板4 极简图标角标</title>
+<style>
+:root{--bg:#f4f6f9;--panel:#fff;--panel2:#eef1f5;--text:#1b1f24;--muted:#6b7280;--border:#e3e7ee;--accent:#2563eb;--ok:#16a34a;--err:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+.app{max-width:800px;margin:0 auto;height:100vh;display:flex;flex-direction:column;background:var(--panel)}
+.head{padding:10px 18px;border-bottom:1px solid var(--border);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.tag{font-size:12px;color:var(--muted);font-weight:400}
+.msgs{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:10px}.row.user{flex-direction:row-reverse}
+.av{width:30px;height:30px;border-radius:8px;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted);flex:0 0 auto}
+.bub{max-width:72%;background:var(--panel2);border:1px solid var(--border);border-radius:12px;padding:9px 13px}
+.row.user .bub{background:#e6efff;border-color:#c9ddff}
+.composer{border-top:1px solid var(--border);padding:10px 14px 12px;position:relative}
+.inputrow{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:none;border:1px solid var(--border);border-radius:10px;padding:10px;font:inherit;outline:none}
+textarea:focus{border-color:var(--accent)}
+.send{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 18px;font-weight:600;cursor:pointer}
+/* ===== 核心:极简图标 + 数字角标(右对齐) ===== */
+.icons{display:flex;justify-content:flex-end;align-items:center;gap:20px;margin-top:9px;padding-right:6px}
+.ico{position:relative;font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.ico.run{color:var(--accent)}
+.ico.act{cursor:pointer}.ico.act:hover{color:var(--accent)}
+.badge{position:absolute;top:-8px;right:-11px;background:var(--accent);color:#fff;font-size:10px;line-height:1;border-radius:999px;padding:2px 5px;min-width:8px;text-align:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:bz 1s infinite}
+@keyframes bz{0%,100%{opacity:.3}50%{opacity:1}}
+.pop{position:absolute;right:14px;bottom:60px;width:330px;background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 40px rgba(16,24,40,.18);padding:8px;display:none;z-index:6}
+.pop.open{display:block}
+.poptip{font-size:11px;color:var(--muted);padding:4px 8px 6px}
+.shrow{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px}
+.shrow:hover{background:var(--panel2)}
+.shrow .cmd{flex:1;font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stop{font-size:11px;color:var(--err);background:none;border:1px solid var(--border);border-radius:6px;padding:2px 8px;cursor:pointer}
+.stop:hover{border-color:var(--err)}
+.empty{font-size:12px;color:var(--muted);padding:8px;text-align:center}
+</style></head><body>
+<div class="app">
+  <div class="head">对话 · myproject <span class="tag">样板 4 · 极简图标角标</span></div>
+  <div class="msgs">
+    <div class="row user"><div class="av">我</div><div class="bub">帮我把开发服务器和后端都跑起来</div></div>
+    <div class="row"><div class="av">AI</div><div class="bub">好的,我在后台启动 <code>npm run dev</code> 和 <code>python server.py</code>…</div></div>
+  </div>
+  <div class="composer">
+    <div class="pop" id="pop">
+      <div class="poptip">后台 shell(Agent run_in_background 跑的;停止 = 让 Agent KillShell)</div>
+      <div class="shrow"><span class="dot"></span><span class="cmd">bash_1 · npm run dev</span><button class="stop" onclick="kill(this)">停止</button></div>
+      <div class="shrow"><span class="dot"></span><span class="cmd">bash_2 · python server.py</span><button class="stop" onclick="kill(this)">停止</button></div>
+    </div>
+    <div class="inputrow">
+      <textarea rows="1" placeholder="输入消息,/ 唤出命令…"></textarea>
+      <button class="send">发送</button>
+    </div>
+    <div class="icons">
+      <span class="ico" title="当前上下文 128.4k / 最大 200k token(64%)">🧠 128k</span>
+      <span class="ico run" title="Agent 执行中 · 12s"><span class="dot"></span> 执行中</span>
+      <span class="ico act" id="shbtn" onclick="toggle(event)" title="后台 shell(点开可停止)">🖥<span class="badge" id="shn">2</span></span>
+    </div>
+  </div>
+</div>
+<script>
+var pop=document.getElementById('pop');
+function toggle(e){e.stopPropagation();pop.classList.toggle('open')}
+document.addEventListener('click',function(){pop.classList.remove('open')});
+pop.addEventListener('click',function(e){e.stopPropagation()});
+function kill(b){b.closest('.shrow').remove();var n=pop.querySelectorAll('.shrow').length;var bd=document.getElementById('shn');if(n){bd.textContent=n}else{bd.style.display='none';pop.innerHTML='<div class="empty">没有后台 shell 了</div>'}}
+</script>
+</body></html>

@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>样板2 上方悬浮条</title>
+<style>
+:root{--bg:#f4f6f9;--panel:#fff;--panel2:#eef1f5;--text:#1b1f24;--muted:#6b7280;--border:#e3e7ee;--accent:#2563eb;--ok:#16a34a;--err:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+.app{max-width:800px;margin:0 auto;height:100vh;display:flex;flex-direction:column;background:var(--panel)}
+.head{padding:10px 18px;border-bottom:1px solid var(--border);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.tag{font-size:12px;color:var(--muted);font-weight:400}
+.msgs{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:10px}.row.user{flex-direction:row-reverse}
+.av{width:30px;height:30px;border-radius:8px;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted);flex:0 0 auto}
+.bub{max-width:72%;background:var(--panel2);border:1px solid var(--border);border-radius:12px;padding:9px 13px}
+.row.user .bub{background:#e6efff;border-color:#c9ddff}
+.composer{border-top:1px solid var(--border);padding:10px 14px 12px;position:relative}
+.inputrow{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:none;border:1px solid var(--border);border-radius:10px;padding:10px;font:inherit;outline:none}
+textarea:focus{border-color:var(--accent)}
+.send{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 18px;font-weight:600;cursor:pointer}
+/* ===== 核心:上方独立悬浮胶囊条 ===== */
+.floatbar{position:absolute;left:50%;top:-16px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--border);border-radius:999px;box-shadow:0 6px 20px rgba(16,24,40,.12);padding:6px 16px;font-size:12px;color:var(--muted);white-space:nowrap}
+.fb-seg{display:inline-flex;align-items:center;gap:6px}
+.tokbar{width:54px;height:5px;border-radius:3px;background:#dfe4ec;overflow:hidden}
+.tokfill{height:100%;background:var(--accent)}
+.run{color:var(--accent)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;animation:bz 1s infinite}
+@keyframes bz{0%,100%{opacity:.3}50%{opacity:1}}
+.fb-sh{cursor:pointer;color:var(--accent)}
+.pop{position:absolute;left:50%;transform:translateX(-50%);bottom:96px;width:340px;background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 40px rgba(16,24,40,.18);padding:8px;display:none;z-index:6}
+.pop.open{display:block}
+.poptip{font-size:11px;color:var(--muted);padding:4px 8px 6px}
+.shrow{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px}
+.shrow:hover{background:var(--panel2)}
+.shrow .cmd{flex:1;font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stop{font-size:11px;color:var(--err);background:none;border:1px solid var(--border);border-radius:6px;padding:2px 8px;cursor:pointer}
+.stop:hover{border-color:var(--err)}
+.empty{font-size:12px;color:var(--muted);padding:8px;text-align:center}
+</style></head><body>
+<div class="app">
+  <div class="head">对话 · myproject <span class="tag">样板 2 · 上方悬浮条</span></div>
+  <div class="msgs">
+    <div class="row user"><div class="av">我</div><div class="bub">帮我把开发服务器和后端都跑起来</div></div>
+    <div class="row"><div class="av">AI</div><div class="bub">好的,我在后台启动 <code>npm run dev</code> 和 <code>python server.py</code>…</div></div>
+  </div>
+  <div class="composer">
+    <div class="floatbar">
+      <span class="fb-seg" title="当前上下文 / 最大 token">🧠 128.4k/200k <span class="tokbar"><span class="tokfill" style="width:64%"></span></span></span>
+      <span class="fb-seg run"><span class="dot"></span> 执行中 · 12s</span>
+      <span class="fb-seg fb-sh" id="shbtn" onclick="toggle(event)">🖥 <b id="shn">2</b> shell ▴</span>
+    </div>
+    <div class="pop" id="pop">
+      <div class="poptip">后台 shell(Agent run_in_background 跑的;停止 = 让 Agent KillShell)</div>
+      <div class="shrow"><span class="dot"></span><span class="cmd">bash_1 · npm run dev</span><button class="stop" onclick="kill(this)">停止</button></div>
+      <div class="shrow"><span class="dot"></span><span class="cmd">bash_2 · python server.py</span><button class="stop" onclick="kill(this)">停止</button></div>
+    </div>
+    <div class="inputrow">
+      <textarea rows="1" placeholder="输入消息,/ 唤出命令…"></textarea>
+      <button class="send">发送</button>
+    </div>
+  </div>
+</div>
+<script>
+var pop=document.getElementById('pop');
+function toggle(e){e.stopPropagation();pop.classList.toggle('open')}
+document.addEventListener('click',function(){pop.classList.remove('open')});
+pop.addEventListener('click',function(e){e.stopPropagation()});
+function kill(b){b.closest('.shrow').remove();var n=pop.querySelectorAll('.shrow').length;document.getElementById('shn').textContent=n;document.getElementById('shbtn').style.display=n?'':'none';if(!n)pop.innerHTML='<div class="empty">没有后台 shell 了</div>'}
+</script>
+</body></html>

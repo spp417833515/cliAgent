@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliagent"
+version = "0.1.0"
+description = "cliAgent 工作台 —— 替代终端的 Claude Code 多 Agent 工作台(单进程同源托管 UI + API)"
+requires-python = ">=3.11"
+# 核心 = Agent 库(core/config/events),不含 web 栈。精确钉版 → 构建可复现。
+# claude-agent-sdk 钉死:本仓单点用其 _internal.sessions(sessions/store.py),升级须人工验私有 API。
+dependencies = [
+  "pydantic==2.13.4",
+  "anyio==4.13.0",
+  "filelock==3.29.0",
+  "claude-agent-sdk==0.2.87",
+]
+
+[project.optional-dependencies]
+# web 同源托管栈:`python -m cliagent` / PyInstaller 打包需装 [serving]。
+# cryptography:secret_box 的 KEY-at-rest 加密依赖(sessions 持久化层用,core Agent 库不 import)。
+# 直接 import(secret_box.py)必须显式声明,否则干净机器 `pip install -e ".[serving]"` 后启动即 ModuleNotFoundError。
+serving = [
+  "fastapi==0.136.3",
+  "uvicorn==0.48.0",
+  "cryptography==48.0.0",
+]
+# 测试工具:asyncio_mode=auto 依赖 pytest-asyncio 接管 async 测试。
+dev = [
+  "pytest==9.0.3",
+  "pytest-asyncio==1.4.0",
+]
+
+[project.scripts]
+cliagent = "cliagent.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+# 让 `python -m pytest tests -q` 默认接管 async 测试(否则 7 个 async 合约测试静默不跑 = 假绿)。
+asyncio_mode = "auto"

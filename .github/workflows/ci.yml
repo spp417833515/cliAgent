@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:        # 手动触发 online e2e(见下方 e2e job)
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[dev,serving]"
+      - name: Deterministic unit tests (no model / no server)
+        run: python -m pytest tests -q
+      - name: Deterministic example scripts (no model/server/network — 真实跑断言,进门禁)
+        run: |
+          for t in test_frame_channel test_usage_extract test_providers test_templates \
+                   test_skills_store test_mcp_store test_skills_mcp_service test_skill_sync; do
+            echo "=== $t ===" && python examples/$t.py || exit 1
+          done
+      - name: Compile-check online e2e scripts (依赖模型/后端的 examples — 只验语法不实跑)
+        run: python -m compileall -q examples
+      # 注:examples/ 是依赖真实模型 + 运行中后端的 online e2e,**不进门禁**(按 D10-6 分层);
+      #     此处只做无模型的编译检查,防其随重构静默失效。真跑见下方 e2e job / examples/run_e2e.py。
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm --prefix web install
+      - run: npm --prefix web test
+      - run: npm --prefix web run build
+
+  e2e:
+    # Online e2e(替代终端新特性 7 件套 + 更早 e2e):依赖**真实模型 + reclaude CLI + 凭证**。
+    # 仅手动触发(workflow_dispatch),**不阻塞 push/PR**。需在装有 reclaude 且已登录的 runner 上跑;
+    # stock ubuntu 无 reclaude → 预期失败,故不放进默认门禁。本地等价命令:python examples/run_e2e.py
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[dev,serving]"
+      - name: Online e2e suite (real model · 起后端 + 跑 run_e2e.py 汇总)
+        run: python examples/run_e2e.py

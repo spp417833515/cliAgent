@@ -1,0 +1,1098 @@
+{
+  "version": "1.60.0",
+  "viteVersion": "6.4.3",
+  "registerSourceHash": "ea233d95b980072c81eb49458aee55f5d33fdb02",
+  "components": [
+    {
+      "id": "D__admin_Desktop_cliAgent_web_src_Composer_jsx",
+      "filename": "D:\\admin\\Desktop\\cliAgent\\web\\src\\Composer.pw.jsx",
+      "importSource": "./Composer.jsx"
+    },
+    {
+      "id": "D__admin_Desktop_cliAgent_web_src_MessageList_jsx",
+      "filename": "D:\\admin\\Desktop\\cliAgent\\web\\src\\MessageList.pw.jsx",
+      "importSource": "./MessageList.jsx"
+    },
+    {
+      "id": "D__admin_Desktop_cliAgent_web_src_RunStatusDock_jsx",
+      "filename": "D:\\admin\\Desktop\\cliAgent\\web\\src\\RunStatusDock.pw.jsx",
+      "importSource": "./RunStatusDock.jsx"
+    }
+  ],
+  "sources": {
+    "D:/admin/Desktop/cliAgent/web/playwright/index.html": {
+      "timestamp": 1780467761977.4973
+    },
+    "D:/admin/Desktop/cliAgent/web/playwright/index.jsx": {
+      "timestamp": 1780467771098.194
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react/index.js": {
+      "timestamp": 1780189142274.0642
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react-dom/client.js": {
+      "timestamp": 1780189142275.0642
+    },
+    "D:/admin/Desktop/cliAgent/web/src/styles.css": {
+      "timestamp": 1780624170302.9707
+    },
+    "D:/admin/Desktop/cliAgent/web/src/MessageList.jsx": {
+      "timestamp": 1780623986989.6787
+    },
+    "D:/admin/Desktop/cliAgent/web/src/Composer.jsx": {
+      "timestamp": 1780656288360.1333
+    },
+    "D:/admin/Desktop/cliAgent/web/src/RunStatusDock.jsx": {
+      "timestamp": 1780656225685.2349
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react/cjs/react.production.min.js": {
+      "timestamp": 1780189142386.7534
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react-dom/index.js": {
+      "timestamp": 1780189142286.1953
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react/jsx-runtime.js": {
+      "timestamp": 1780189142296.1907
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react-markdown/index.js": {
+      "timestamp": 1780193979260.868
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-gfm/index.js": {
+      "timestamp": 1780193979094.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/src/status.js": {
+      "timestamp": 1780623634018.0977
+    },
+    "D:/admin/Desktop/cliAgent/web/src/api.js": {
+      "timestamp": 1780624799311.0266
+    },
+    "D:/admin/Desktop/cliAgent/web/src/spec.js": {
+      "timestamp": 1780656172729.777
+    },
+    "D:/admin/Desktop/cliAgent/web/src/clientCommands.js": {
+      "timestamp": 1780451517435.579
+    },
+    "D:/admin/Desktop/cliAgent/web/src/labels.js": {
+      "timestamp": 1780426477170.7273
+    },
+    "D:/admin/Desktop/cliAgent/web/src/Toast.jsx": {
+      "timestamp": 1780569264305.6543
+    },
+    "D:/admin/Desktop/cliAgent/web/src/ActionDock.jsx": {
+      "timestamp": 1780560654475.489
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react-markdown/lib/index.js": {
+      "timestamp": 1780193979311.946
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-gfm/lib/index.js": {
+      "timestamp": 1780193979115.1887
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react/cjs/react-jsx-runtime.production.min.js": {
+      "timestamp": 1780189142351.5232
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/react-dom/cjs/react-dom.production.min.js": {
+      "timestamp": 1780189142496.1213
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/scheduler/index.js": {
+      "timestamp": 1780189142272.0642
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/devlop/lib/default.js": {
+      "timestamp": 1780193979097.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/hast-util-to-jsx-runtime/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-rehype/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/html-url-attributes/index.js": {
+      "timestamp": 1780193979094.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unified/index.js": {
+      "timestamp": 1780193979115.1887
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-parse/index.js": {
+      "timestamp": 1780193979094.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-visit/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/hast-util-to-jsx-runtime/lib/index.js": {
+      "timestamp": 1780193979116.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/index.js": {
+      "timestamp": 1780193979220.4817
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-rehype/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/html-url-attributes/lib/index.js": {
+      "timestamp": 1780193979115.1887
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/remark-parse/lib/index.js": {
+      "timestamp": 1780193979115.1887
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/lib/index.js": {
+      "timestamp": 1780193979116.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-visit/lib/index.js": {
+      "timestamp": 1780193979115.1887
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-combine-extensions/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-footnote/index.js": {
+      "timestamp": 1780193979153.1006
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-autolink-literal/index.js": {
+      "timestamp": 1780193979149.8906
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unified/lib/index.js": {
+      "timestamp": 1780193979140.8342
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-strikethrough/index.js": {
+      "timestamp": 1780193979148.8909
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-table/index.js": {
+      "timestamp": 1780193979181.6929
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-tagfilter/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/scheduler/cjs/scheduler.production.min.js": {
+      "timestamp": 1780189142367.6682
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-task-list-item/index.js": {
+      "timestamp": 1780193979148.8909
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/footer.js": {
+      "timestamp": 1780193979193.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/index.js": {
+      "timestamp": 1780193979225.4817
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/index.js": {
+      "timestamp": 1780193979223.4812
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/comma-separated-tokens/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/hast-util-whitespace/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/estree-util-is-identifier-name/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/index.js": {
+      "timestamp": 1780193979202.273
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/style-to-js/cjs/index.js": {
+      "timestamp": 1780193979096.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-position/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/space-separated-tokens/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/lib/minurl.browser.js": {
+      "timestamp": 1780193979190.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile-message/index.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-from-markdown/index.js": {
+      "timestamp": 1780193979143.89
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/lib/minproc.browser.js": {
+      "timestamp": 1780193979169.6794
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/lib/minpath.browser.js": {
+      "timestamp": 1780193979140.8342
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-autolink-literal/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-strikethrough/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-table/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-footnote/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-task-list-item/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-visit-parents/index.js": {
+      "timestamp": 1780193979134.301
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-footnote/lib/html.js": {
+      "timestamp": 1780193979123.797
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-chunked/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-footnote/lib/syntax.js": {
+      "timestamp": 1780193979185.1997
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-autolink-literal/lib/syntax.js": {
+      "timestamp": 1780193979186.2
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-autolink-literal/lib/html.js": {
+      "timestamp": 1780193979119.7148
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-strikethrough/lib/html.js": {
+      "timestamp": 1780193979117.71
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-strikethrough/lib/syntax.js": {
+      "timestamp": 1780193979180.6885
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-table/lib/html.js": {
+      "timestamp": 1780193979161.0146
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-table/lib/syntax.js": {
+      "timestamp": 1780193979208.2866
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-tagfilter/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/bail/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/extend/index.js": {
+      "timestamp": 1780193979167.1704
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/trough/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/is-plain-obj/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unified/lib/callable-instance.js": {
+      "timestamp": 1780193979097.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-task-list-item/lib/html.js": {
+      "timestamp": 1780193979118.7146
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-task-list-item/lib/syntax.js": {
+      "timestamp": 1780193979180.1863
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/style-to-object/cjs/index.js": {
+      "timestamp": 1780193979094.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/style-to-js/cjs/utilities.js": {
+      "timestamp": 1780193979156.4417
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/@ungap/structured-clone/esm/index.js": {
+      "timestamp": 1780193979153.1006
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/blockquote.js": {
+      "timestamp": 1780193979100.92
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-sanitize-uri/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/state.js": {
+      "timestamp": 1780193979245.7744
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/code.js": {
+      "timestamp": 1780193979154.441
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/delete.js": {
+      "timestamp": 1780193979170.6794
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/break.js": {
+      "timestamp": 1780193979130.7954
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/footnote-reference.js": {
+      "timestamp": 1780193979198.2588
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/emphasis.js": {
+      "timestamp": 1780193979186.2
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/html.js": {
+      "timestamp": 1780193979209.515
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/image-reference.js": {
+      "timestamp": 1780193979213.5312
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/image.js": {
+      "timestamp": 1780193979217.6672
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/inline-code.js": {
+      "timestamp": 1780193979227.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/heading.js": {
+      "timestamp": 1780193979204.7793
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/link-reference.js": {
+      "timestamp": 1780193979229.1572
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/link.js": {
+      "timestamp": 1780193979231.1614
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/paragraph.js": {
+      "timestamp": 1780193979235.7534
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/list-item.js": {
+      "timestamp": 1780193979232.1619
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/list.js": {
+      "timestamp": 1780193979234.1758
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/strong.js": {
+      "timestamp": 1780193979247.7754
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/root.js": {
+      "timestamp": 1780193979242.7754
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/table.js": {
+      "timestamp": 1780193979251.854
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/table-row.js": {
+      "timestamp": 1780193979250.3428
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/text.js": {
+      "timestamp": 1780193979251.854
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/table-cell.js": {
+      "timestamp": 1780193979248.775
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/handlers/thematic-break.js": {
+      "timestamp": 1780193979253.3567
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/hast-util-whitespace/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/merge.js": {
+      "timestamp": 1780193979213.5312
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/estree-util-is-identifier-name/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/html.js": {
+      "timestamp": 1780193979199.2588
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/xlink.js": {
+      "timestamp": 1780193979227.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/aria.js": {
+      "timestamp": 1780193979097.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/svg.js": {
+      "timestamp": 1780193979223.4812
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/xmlns.js": {
+      "timestamp": 1780193979230.162
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/xml.js": {
+      "timestamp": 1780193979229.1572
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/hast-to-react.js": {
+      "timestamp": 1780193979195.199
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/normalize.js": {
+      "timestamp": 1780193979216.667
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/find.js": {
+      "timestamp": 1780193979190.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-position/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile/lib/minurl.shared.js": {
+      "timestamp": 1780193979199.2588
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/vfile-message/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-from-markdown/lib/index.js": {
+      "timestamp": 1780193979159.0166
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-strikethrough/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-autolink-literal/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-table/lib/index.js": {
+      "timestamp": 1780193979112.6826
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-task-list-item/lib/index.js": {
+      "timestamp": 1780193979112.6826
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-gfm-footnote/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-normalize-identifier/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/index.js": {
+      "timestamp": 1780193979255.864
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-visit-parents/lib/index.js": {
+      "timestamp": 1780193979153.1006
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-factory-space/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-character/index.js": {
+      "timestamp": 1780193979116.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-classify-character/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-resolve-all/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-table/lib/infer.js": {
+      "timestamp": 1780193979195.199
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/trough/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-extension-gfm-table/lib/edit-map.js": {
+      "timestamp": 1780193979119.7148
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/inline-style-parser/cjs/index.js": {
+      "timestamp": 1780193979118.7146
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/@ungap/structured-clone/esm/deserialize.js": {
+      "timestamp": 1780193979116.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/@ungap/structured-clone/esm/serialize.js": {
+      "timestamp": 1780193979194.1982
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-encode/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-hast/lib/revert.js": {
+      "timestamp": 1780193979240.7708
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/trim-lines/index.js": {
+      "timestamp": 1780193979092.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/schema.js": {
+      "timestamp": 1780193979220.4817
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/create.js": {
+      "timestamp": 1780193979167.6753
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/types.js": {
+      "timestamp": 1780193979225.4817
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/case-insensitive-transform.js": {
+      "timestamp": 1780193979126.797
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/info.js": {
+      "timestamp": 1780193979208.2866
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/case-sensitive-transform.js": {
+      "timestamp": 1780193979148.8909
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/property-information/lib/util/defined-info.js": {
+      "timestamp": 1780193979182.6917
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-stringify-position/index.js": {
+      "timestamp": 1780193979092.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/index.js": {
+      "timestamp": 1780193979227.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-string/index.js": {
+      "timestamp": 1780193979092.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-decode-numeric-character-reference/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/decode-named-character-reference/index.dom.js": {
+      "timestamp": 1780193979093.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-decode-string/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/ccount/index.js": {
+      "timestamp": 1780193979092.901
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/index.js": {
+      "timestamp": 1780193979255.864
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-find-and-replace/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/markdown-table/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/attention.js": {
+      "timestamp": 1780193979126.797
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/blank-line.js": {
+      "timestamp": 1780193979188.1992
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/block-quote.js": {
+      "timestamp": 1780193979199.2588
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/character-escape.js": {
+      "timestamp": 1780193979208.2866
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/character-reference.js": {
+      "timestamp": 1780193979217.6672
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/code-indented.js": {
+      "timestamp": 1780193979227.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/autolink.js": {
+      "timestamp": 1780193979162.0144
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/code-text.js": {
+      "timestamp": 1780193979231.1614
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/code-fenced.js": {
+      "timestamp": 1780193979224.4814
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/content.js": {
+      "timestamp": 1780193979234.1758
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/hard-break-escape.js": {
+      "timestamp": 1780193979244.775
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/definition.js": {
+      "timestamp": 1780193979239.752
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/heading-atx.js": {
+      "timestamp": 1780193979247.7754
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/html-flow.js": {
+      "timestamp": 1780193979250.8506
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/html-text.js": {
+      "timestamp": 1780193979253.3567
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/label-start-image.js": {
+      "timestamp": 1780193979262.868
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/label-start-link.js": {
+      "timestamp": 1780193979264.9016
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/label-end.js": {
+      "timestamp": 1780193979260.868
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/line-ending.js": {
+      "timestamp": 1780193979266.906
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/list.js": {
+      "timestamp": 1780193979268.9224
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/thematic-break.js": {
+      "timestamp": 1780193979273.1135
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-core-commonmark/lib/setext-underline.js": {
+      "timestamp": 1780193979270.922
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-is/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-visit-parents/lib/color.js": {
+      "timestamp": 1780193979095.9016
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/@ungap/structured-clone/esm/types.js": {
+      "timestamp": 1780193979204.7793
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-stringify-position/lib/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/parse.js": {
+      "timestamp": 1780193979230.162
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/postprocess.js": {
+      "timestamp": 1780193979232.1619
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/compile.js": {
+      "timestamp": 1780193979131.797
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-string/lib/index.js": {
+      "timestamp": 1780193979114.1877
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/index.js": {
+      "timestamp": 1780193979258.8684
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-subtokenize/index.js": {
+      "timestamp": 1780193979116.1987
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-factory-whitespace/index.js": {
+      "timestamp": 1780193979112.6826
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/index.js": {
+      "timestamp": 1780193979259.8682
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-find-and-replace/lib/index.js": {
+      "timestamp": 1780193979111.6846
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-factory-label/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-factory-destination/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-html-tag-name/index.js": {
+      "timestamp": 1780193979090.9014
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-factory-title/index.js": {
+      "timestamp": 1780193979112.6826
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/preprocess.js": {
+      "timestamp": 1780193979236.7522
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/unist-util-is/lib/index.js": {
+      "timestamp": 1780193979113.185
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/initialize/document.js": {
+      "timestamp": 1780193979215.5293
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/initialize/content.js": {
+      "timestamp": 1780193979192.199
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/constructs.js": {
+      "timestamp": 1780193979167.6753
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/initialize/flow.js": {
+      "timestamp": 1780193979223.4812
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/initialize/text.js": {
+      "timestamp": 1780193979247.7754
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark/lib/create-tokenizer.js": {
+      "timestamp": 1780193979203.776
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/blockquote.js": {
+      "timestamp": 1780193979129.7954
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/break.js": {
+      "timestamp": 1780193979149.8906
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/code.js": {
+      "timestamp": 1780193979226.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/emphasis.js": {
+      "timestamp": 1780193979236.7522
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/definition.js": {
+      "timestamp": 1780193979234.748
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/html.js": {
+      "timestamp": 1780193979251.854
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/image-reference.js": {
+      "timestamp": 1780193979253.3567
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/heading.js": {
+      "timestamp": 1780193979250.8506
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/image.js": {
+      "timestamp": 1780193979254.36
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/link.js": {
+      "timestamp": 1780193979264.9016
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/list.js": {
+      "timestamp": 1780193979267.9187
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/paragraph.js": {
+      "timestamp": 1780193979268.9224
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/inline-code.js": {
+      "timestamp": 1780193979261.869
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/list-item.js": {
+      "timestamp": 1780193979265.9055
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/strong.js": {
+      "timestamp": 1780193979273.1135
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/root.js": {
+      "timestamp": 1780193979270.922
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/link-reference.js": {
+      "timestamp": 1780193979262.868
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/text.js": {
+      "timestamp": 1780193979274.124
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/handle/thematic-break.js": {
+      "timestamp": 1780193979275.1248
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/micromark-util-subtokenize/lib/splice-buffer.js": {
+      "timestamp": 1780193979155.4414
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/zwitch/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/configure.js": {
+      "timestamp": 1780193979229.1572
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/join.js": {
+      "timestamp": 1780193979262.868
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/association.js": {
+      "timestamp": 1780193979100.92
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/compile-pattern.js": {
+      "timestamp": 1780193979227.6538
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/unsafe.js": {
+      "timestamp": 1780193979278.1238
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/container-phrasing.js": {
+      "timestamp": 1780193979232.1619
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/container-flow.js": {
+      "timestamp": 1780193979231.1614
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/safe.js": {
+      "timestamp": 1780193979272.114
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/indent-lines.js": {
+      "timestamp": 1780193979254.36
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/track.js": {
+      "timestamp": 1780193979276.124
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/escape-string-regexp/index.js": {
+      "timestamp": 1780193979089.4082
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-fence.js": {
+      "timestamp": 1780193979203.2727
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/pattern-in-scope.js": {
+      "timestamp": 1780193979269.9226
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/format-code-as-indented.js": {
+      "timestamp": 1780193979246.7764
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/longest-streak/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/encode-character-reference.js": {
+      "timestamp": 1780193979241.7744
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-emphasis.js": {
+      "timestamp": 1780193979197.2583
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-quote.js": {
+      "timestamp": 1780193979213.5312
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/encode-info.js": {
+      "timestamp": 1780193979244.775
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/format-heading-as-setext.js": {
+      "timestamp": 1780193979247.7754
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-bullet.js": {
+      "timestamp": 1780193979192.199
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/format-link-as-autolink.js": {
+      "timestamp": 1780193979248.775
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-bullet-ordered.js": {
+      "timestamp": 1780193979168.68
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-bullet-other.js": {
+      "timestamp": 1780193979184.195
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-rule.js": {
+      "timestamp": 1780193979221.482
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-strong.js": {
+      "timestamp": 1780193979224.4814
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-list-item-indent.js": {
+      "timestamp": 1780193979208.2866
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-phrasing/index.js": {
+      "timestamp": 1780193979091.9011
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-to-markdown/lib/util/check-rule-repetition.js": {
+      "timestamp": 1780193979217.6672
+    },
+    "D:/admin/Desktop/cliAgent/web/node_modules/mdast-util-phrasing/lib/index.js": {
+      "timestamp": 1780193979113.185
+    }
+  },
+  "deps": {
+    "D:\\admin\\Desktop\\cliAgent\\web\\src\\Composer.jsx": [
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\Composer.jsx",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\api.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\clientCommands.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\labels.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\RunStatusDock.jsx",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\status.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\ActionDock.jsx",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\Toast.jsx"
+    ],
+    "D:\\admin\\Desktop\\cliAgent\\web\\src\\MessageList.jsx": [
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\MessageList.jsx",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\react-markdown\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\react-markdown\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\devlop\\lib\\default.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\hast-util-to-jsx-runtime\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\hast-util-to-jsx-runtime\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\comma-separated-tokens\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\estree-util-is-identifier-name\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\estree-util-is-identifier-name\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\hast-util-whitespace\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\hast-util-whitespace\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\merge.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\schema.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\aria.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\create.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\normalize.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\defined-info.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\info.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\types.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\case-insensitive-transform.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\util\\case-sensitive-transform.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\svg.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\xlink.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\xmlns.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\xml.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\hast-to-react.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\property-information\\lib\\find.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\space-separated-tokens\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-position\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-position\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile-message\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile-message\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-stringify-position\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-stringify-position\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\html-url-attributes\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\html-url-attributes\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-parse\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-parse\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-from-markdown\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-from-markdown\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-string\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-string\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\compile.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\decode-named-character-reference\\index.dom.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-chunked\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-combine-extensions\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-decode-numeric-character-reference\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-encode\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-normalize-identifier\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-sanitize-uri\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-character\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\parse.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\initialize\\content.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-factory-space\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\initialize\\document.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\initialize\\flow.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\attention.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-classify-character\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-resolve-all\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\autolink.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\blank-line.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\block-quote.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\character-escape.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\character-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\code-fenced.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\code-indented.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\code-text.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\content.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-subtokenize\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-subtokenize\\lib\\splice-buffer.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\definition.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-factory-destination\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-factory-label\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-factory-title\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-factory-whitespace\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\hard-break-escape.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\heading-atx.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\html-flow.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-html-tag-name\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\html-text.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\label-end.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\label-start-image.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\label-start-link.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\line-ending.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\list.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\thematic-break.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-core-commonmark\\lib\\setext-underline.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\initialize\\text.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\constructs.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\create-tokenizer.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\postprocess.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark\\lib\\preprocess.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-util-decode-string\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-rehype\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\blockquote.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\break.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\code.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\delete.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\emphasis.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\footnote-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\heading.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\image-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\revert.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\image.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\inline-code.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\link-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\link.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\list-item.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\list.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\paragraph.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\root.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\strong.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\table.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\table-row.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\table-cell.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\text.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\trim-lines\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\handlers\\thematic-break.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\footer.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\@ungap\\structured-clone\\esm\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\@ungap\\structured-clone\\esm\\deserialize.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\@ungap\\structured-clone\\esm\\types.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\@ungap\\structured-clone\\esm\\serialize.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-hast\\lib\\state.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-visit\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-visit\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-visit-parents\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-visit-parents\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-is\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-is\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unist-util-visit-parents\\lib\\color.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-rehype\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unified\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unified\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\bail\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\is-plain-obj\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\trough\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\trough\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\lib\\minpath.browser.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\lib\\minproc.browser.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\lib\\minurl.browser.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\vfile\\lib\\minurl.shared.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\unified\\lib\\callable-instance.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-gfm\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\remark-gfm\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-autolink-literal\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-autolink-literal\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\ccount\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-find-and-replace\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-find-and-replace\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\escape-string-regexp\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-footnote\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-footnote\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-strikethrough\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-strikethrough\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-table\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-table\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\markdown-table\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\zwitch\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\configure.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\blockquote.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\break.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\pattern-in-scope.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\code.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\longest-streak\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\format-code-as-indented.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-fence.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\definition.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-quote.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\emphasis.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-emphasis.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\encode-character-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\encode-info.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\heading.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\format-heading-as-setext.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\image.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\image-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\inline-code.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\link.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\format-link-as-autolink.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\link-reference.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\list.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-bullet.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-bullet-other.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-bullet-ordered.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-rule.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\list-item.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-list-item-indent.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\paragraph.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\root.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-phrasing\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-phrasing\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\strong.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-strong.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\text.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\handle\\thematic-break.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\check-rule-repetition.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\join.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\unsafe.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\association.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\compile-pattern.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\container-phrasing.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\container-flow.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\indent-lines.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\safe.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-to-markdown\\lib\\util\\track.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-task-list-item\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\mdast-util-gfm-task-list-item\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-autolink-literal\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-autolink-literal\\lib\\syntax.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-autolink-literal\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-footnote\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-footnote\\lib\\syntax.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-footnote\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-strikethrough\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-strikethrough\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-strikethrough\\lib\\syntax.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-table\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-table\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-table\\lib\\syntax.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-table\\lib\\edit-map.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-table\\lib\\infer.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-tagfilter\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-tagfilter\\lib\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-task-list-item\\index.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-task-list-item\\lib\\html.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\node_modules\\micromark-extension-gfm-task-list-item\\lib\\syntax.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\spec.js",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\status.js"
+    ],
+    "D:\\admin\\Desktop\\cliAgent\\web\\src\\RunStatusDock.jsx": [
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\RunStatusDock.jsx",
+      "D:\\admin\\Desktop\\cliAgent\\web\\src\\status.js"
+    ]
+  }
+}
